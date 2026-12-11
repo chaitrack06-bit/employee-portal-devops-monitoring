@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -10,14 +11,14 @@ pipeline {
 
         stage('Build Docker Image') {
             steps {
-                bat 'docker --version'
-                bat 'docker build -t employee-portal:v1 .'
+                bat '"C:\\Users\\Chaitra\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" --version'
+                bat '"C:\\Users\\Chaitra\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t employee-portal:v1 .'
             }
         }
 
         stage('Check Docker Image') {
             steps {
-                bat 'docker images'
+                bat '"C:\\Users\\Chaitra\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" images'
             }
         }
     }
